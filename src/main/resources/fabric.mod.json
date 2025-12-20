@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ice_age",
+  "version": "${version}",
+  "name": "Ice Age",
+  "description": "Covers the world in snow",
+  "authors": [
+    "n643064"
+  ],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/poe/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+    ],
+    "main": [
+    ]
+  },
+  "mixins": [
+    "ice_age.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=${minecraft_version}"
+  }
+}

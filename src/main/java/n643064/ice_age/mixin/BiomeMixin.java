@@ -29,11 +29,7 @@ public abstract class BiomeMixin
     {
         cir.setReturnValue(Biome.Precipitation.SNOW);
     }
-    @Inject(method = "getSkyColor", at = @At("HEAD"), cancellable = true)
-    private void getSkyColor(CallbackInfoReturnable<Integer> cir)
-    {
-        cir.setReturnValue(0xE6EAFF);
-    }
+
     @Inject(method = "getFoliageColor", at = @At("HEAD"), cancellable = true)
     private void getDefaultFoliageColor(CallbackInfoReturnable<Integer> cir)
     {
